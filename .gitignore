@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+outputs/
+
+lp/
+lp/node_modules/
+lp/.next/
+lp/.env
+
+lp_v2/
+
+.DS_Store
